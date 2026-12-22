@@ -57,4 +57,4 @@ The [Muse agent example](muse-agent.md) used the same text prompt and 1,024-toke
 
 The earlier Patriot outputs were truncated and contained mistakes, including monitoring CPU utilization rather than CPU temperature and incorrect disk/NVML code. The last output included a complete-looking Python code block but the surrounding response was truncated and the code has not been executed or functionally verified. No comparative coding-quality conclusion is warranted.
 
-Next: matched mmap vs load-mode none at one offload setting, longer-context retrieval tests with more headroom, correctness and tool-call tests.
+Next: matched mmap vs load-mode none at one offload setting, [60K retrieval test completed](patriot-64k.md); more headroom and correctness/tool-call tests remain.

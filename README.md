@@ -28,6 +28,7 @@ Reusing the same input reduced **end-to-end wall time by about 90×** in this si
 | [Muse — short/agent tests](results/muse-agent.md) | Short repeated code fixture ~60 tok/s; 17.20 tok/s on 1,024-token coding sample |
 | [Swift — 64K and checkpoint experiment](results/swift-64k.md) | Five matched manual pairs: median repeated-A first-visible latency 8.13 s → 1.27 s; cold A regressed |
 | [Patriot — 8K coding and offload tuning](results/patriot-8k.md) | 33.39 tok/s with mmap, 4.47 s model-loaded log, 11,411 MiB post-test VRAM |
+| [Patriot — 60K retrieval](results/patriot-64k.md) | 78.82 tok/s cold prefill; 59,996/60,000 input tokens cached on repeat; all three codes found |
 | [Hardware and cooling](hardware.md) | Pre-upgrade single CPU, PCIe x8, SATA SSD |
 | [Build Betelgeuse on a non-AVX2 Xeon](build/betelgeuse-r720.md) | CUDA 13.0, SM86, pinned BasinKV |
 | [Upgrade baseline](upgrades/pre-upgrade-baseline.md) | What to retest after CPU/PCIe/cooling changes |
