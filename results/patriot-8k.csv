@@ -1,0 +1,4 @@
+date,ctx,cpu_moe_first_layers,load_mode,prompt_n,cache_n,prompt_ms,prompt_per_second,predicted_n,predicted_ms,predicted_per_second,wall_seconds,model_loaded_log_seconds,vram_snapshot_mib,gpu_temp_snapshot_c,available_host_ram_gib,finish_reason
+2026-12-22,8192,36,mmap,42,0,1872.41,22.430984666819768,1024,40197.351,25.449438198054395,42.12,3.870182,7987,48,70,length
+2026-12-22,8192,30,none,42,0,1645.51,25.52400167729154,1024,36425.713,28.084556642721033,38.12,,9375,55,61,length
+2026-12-22,8192,24,mmap,42,0,1255.022,33.46554881109654,1024,30635.512,33.392619650032294,31.95,4.474719,11411,58,70,length
