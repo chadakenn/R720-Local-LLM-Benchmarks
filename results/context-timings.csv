@@ -1,0 +1,5 @@
+input_tokens,context_capacity,profile,condition,prompt_n,cache_n,prompt_ms,prompt_per_second,predicted_n,predicted_ms,predicted_per_second,draft_n,draft_n_accepted,wall_seconds,raw_keys_found,final_keys_confirmed,identical_output_to_cold
+250000,262144,agent,cold,250000,0,324949.518,769.3502718166827,128,6888.197,18.437335633693404,286,102,332.08,3,,
+250000,262144,agent,warm,0,250000,284.523,0,128,6220.166,20.41746152755409,272,104,6.75,3,,false
+1048576,1056768,da2,cold,1048576,0,1299705.565,806.7796493585068,250,18596.912,13.389319689204315,491,197,1319.47,3,3,
+1048576,1056768,da2,warm,0,1048576,966.642,0,179,12845.229,13.857285066696749,347,142,14.66,3,3,false

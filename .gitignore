@@ -1,0 +1,11 @@
+*.gguf
+*.safetensors
+*.so
+*.so.*
+*.log
+*.incomplete
+.env
+.env.*
+__pycache__/
+run-*.json
+build-output/
